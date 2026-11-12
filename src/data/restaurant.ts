@@ -1,0 +1,102 @@
+// Contenuti del ristorante. Modifica qui testi, contatti, orari e immagini.
+// Le immagini vanno in /public/images/ (se il file manca viene mostrato un segnaposto).
+// Lasciando vuoti telefono, WhatsApp o Maps, i relativi pulsanti restano disattivati.
+
+export const restaurant = {
+  name: 'Ristorante Olio Piccante',
+  shortName: 'Olio Piccante',
+  city: 'Roma',
+  foundedYear: 1956,
+  demoBadge: 'Sito dimostrativo',
+
+  contact: {
+    phone: '',
+    whatsapp: '',
+    whatsappMessage: 'Buongiorno, vorrei prenotare un tavolo da Olio Piccante.',
+    email: 'info@oliopiccante.example',
+    mapsUrl: '',
+  },
+
+  address: {
+    street: 'Via del Gusto 56',
+    city: 'Roma',
+    note: 'Indirizzo fittizio',
+  },
+
+  hours: [{ days: 'Martedì–Domenica', time: '12:00–15:00 / 19:00–23:00' }],
+
+  social: [
+    { label: 'Instagram', href: '' },
+    { label: 'Facebook', href: '' },
+  ],
+
+  legal: [
+    { label: 'Privacy policy', href: '#' },
+    { label: 'Cookie policy', href: '#' },
+    { label: 'Note legali', href: '#' },
+  ],
+
+  images: {
+    hero: { src: '/images/Tavoli fuori.jfif', alt: 'Tavoli all\'aperto di Ristorante Olio Piccante' },
+    story: { src: '/images/Tavoli.jfif', alt: 'Sala del ristorante con tavoli apparecchiati' },
+    gallery: [
+      { src: '/images/Tavoli.jfif', alt: 'Tavoli apparecchiati nella sala' },
+      { src: '/images/Tavoli fuori.jfif', alt: 'Tavoli all\'aperto' },
+      { src: '/images/cliente che mangia.jfif', alt: 'Cliente che gusta un piatto' },
+      { src: '/images/pizze.jfif', alt: 'Pizze appena sfornate' },
+      { src: '/images/carne.jfif', alt: 'Piatto di carne' },
+      { src: '/images/amatriciana.jfif', alt: 'Piatto di amatriciana' },
+    ],
+  },
+
+  content: {
+    hero: {
+      eyebrow: 'Dal 1956, specialisti del gusto',
+      title: 'Ristorante Olio Piccante: la tradizione ha un sapore. Noi lo rendiamo indimenticabile.',
+      subtitle:
+        'Dal 1956 portiamo in tavola il cuore della cucina italiana. Sapori autentici, ingredienti selezionati e una passione che si tramanda nel tempo. A Roma, ogni piatto racconta una storia.',
+      primaryCta: { label: 'Scopri il nostro menu', href: '#menu' },
+      secondaryCta: { label: 'Prenota un tavolo', href: '#prenota' },
+    },
+    story: {
+      eyebrow: 'Il gusto che attraversa le generazioni',
+      title: 'Settant\'anni di storia. Una passione che non cambia.',
+      stats: [
+        { value: '1956', label: 'custodi della tradizione culinaria italiana' },
+        { value: '70', label: 'anni di passione per la buona cucina' },
+        { value: '3', label: 'grandi specialità: primi, secondi e pizze' },
+      ],
+      body:
+        'Da Olio Piccante crediamo che la buona cucina sia fatta di ingredienti genuini, ricette tramandate e persone che amano stare insieme. Ogni giorno portiamo in tavola il piacere delle cose fatte bene.',
+      cta: { label: 'Scopri le nostre specialità', href: '#menu' },
+    },
+    menu: {
+      eyebrow: 'I sapori parlano da soli',
+      title: 'Scopri il gusto autentico della nostra cucina.',
+      description:
+        'Dai grandi classici della tradizione romana alle nostre pizze, ogni piatto è preparato per regalarti un\'esperienza da ricordare.',
+      fullMenuCta: 'Apri il menu completo',
+    },
+    restaurant: {
+      eyebrow: 'Una storia fatta di passione',
+      title: 'Non serviamo soltanto piatti. Creiamo ricordi.',
+      body:
+        'Nel cuore di Roma, Ristorante Olio Piccante è da generazioni un luogo d\'incontro per chi ama la buona cucina. Qui la tradizione si rinnova ogni giorno, tra profumi familiari, ricette autentiche e il piacere di condividere la tavola.',
+    },
+    booking: {
+      eyebrow: 'Prenota il tuo tavolo',
+      title: 'La buona cucina non si racconta soltanto. Si vive.',
+      body:
+        'Un pranzo in famiglia, una cena speciale o una serata tra amici: ogni occasione è quella giusta per ritrovarsi da Olio Piccante. Ti aspettiamo per condividere il gusto della tradizione.',
+      whatsappLabel: 'Prenota su WhatsApp',
+      callLabel: 'Chiamaci',
+      mapsLabel: 'Apri su Maps',
+    },
+    menuPage: {
+      eyebrow: 'Menu digitale',
+      title: 'Il nostro menu',
+      description: 'Primi, secondi e pizze della casa. Seleziona una categoria per sfogliare i piatti.',
+      backLabel: 'Torna alla home',
+    },
+  },
+} as const;
