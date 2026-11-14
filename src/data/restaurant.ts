@@ -10,11 +10,11 @@ export const restaurant = {
   demoBadge: 'Sito dimostrativo',
 
   contact: {
-    phone: '',
-    whatsapp: '',
+    phone: '+39 3423716606',
+    whatsapp: '393423716606',
     whatsappMessage: 'Buongiorno, vorrei prenotare un tavolo da Olio Piccante.',
     email: 'info@oliopiccante.example',
-    mapsUrl: '',
+    mapsUrl: 'https://share.google/cjpJgwr7Bg4eyTBY2',
   },
 
   address: {
@@ -56,7 +56,7 @@ export const restaurant = {
       subtitle:
         'Dal 1956 portiamo in tavola il cuore della cucina italiana. Sapori autentici, ingredienti selezionati e una passione che si tramanda nel tempo. A Roma, ogni piatto racconta una storia.',
       primaryCta: { label: 'Scopri il nostro menu', href: '#menu' },
-      secondaryCta: { label: 'Prenota un tavolo', href: '#prenota' },
+      mobileCta: { label: 'Prenota un tavolo', href: '#prenota' },
     },
     story: {
       eyebrow: 'Il gusto che attraversa le generazioni',

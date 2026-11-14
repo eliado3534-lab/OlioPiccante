@@ -52,8 +52,8 @@ export default function Navbar({ solid = false }: NavbarProps) {
           ))}
           <li>
             <ActionLink
-              href="/menu"
-              label="Menu completo"
+              href="/#prenota"
+              label="Prenota un tavolo"
               variant={isSolid ? 'primary' : 'light'}
               className="!px-5 !py-2.5"
             />
@@ -91,7 +91,7 @@ export default function Navbar({ solid = false }: NavbarProps) {
             </li>
           ))}
           <li className="pt-3">
-            <ActionLink href="/menu" label="Menu completo" className="w-full" />
+            <ActionLink href="/#prenota" label="Prenota un tavolo" className="w-full" />
           </li>
           <li className="pt-2">
             <span className="block px-4 text-sm text-stone-600">{restaurant.address.street}, {restaurant.address.city}</span>

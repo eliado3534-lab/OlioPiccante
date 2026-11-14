@@ -36,7 +36,12 @@ export default function Hero() {
 
           <div className="animate-fade-up mt-10 flex flex-col gap-4 sm:flex-row [animation-delay:450ms] motion-reduce:animate-none">
             <ActionLink href={hero.primaryCta.href} label={hero.primaryCta.label} variant="light" />
-            <ActionLink href={hero.secondaryCta.href} label={hero.secondaryCta.label} variant="outline" className="border-cream-100/60 text-cream-100 hover:bg-cream-100 hover:text-burgundy-950" />
+            <ActionLink
+              href={hero.mobileCta.href}
+              label={hero.mobileCta.label}
+              variant="outline"
+              className="border-cream-100/60 text-cream-100 hover:bg-cream-100 hover:text-burgundy-950 md:hidden"
+            />
           </div>
         </div>
 

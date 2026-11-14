@@ -28,6 +28,7 @@ export default function Booking() {
             href={whatsappUrl}
             label={booking.whatsappLabel}
             icon={MessageCircle}
+            variant="outline"
             external
             className="!px-8 !py-4 text-base"
           />

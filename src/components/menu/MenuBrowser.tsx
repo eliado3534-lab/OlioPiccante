@@ -32,7 +32,7 @@ export default function MenuBrowser() {
               aria-selected={selected}
               aria-controls="menu-panel"
               onClick={() => setActiveId(category.id)}
-              className={`flex flex-1 items-center justify-center gap-2 rounded-full px-4 py-3 text-sm font-bold uppercase tracking-[0.15em] transition duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-burgundy-700 ${
+              className={`flex min-w-0 flex-1 items-center justify-center gap-1.5 rounded-full px-2.5 py-3 text-[0.7rem] font-bold uppercase tracking-[0.08em] transition duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-burgundy-700 sm:gap-2 sm:px-4 sm:text-sm sm:tracking-[0.15em] ${
                 selected
                   ? 'bg-burgundy-700 text-cream-100 shadow-md shadow-burgundy-950/20'
                   : 'text-burgundy-900 hover:bg-cream-100'

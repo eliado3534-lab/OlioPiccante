@@ -46,7 +46,7 @@ export const menuItems: MenuItem[] = [
     name: 'Tagliata di manzo',
     description: 'Tagliata con rucola, Parmigiano e olio extravergine.',
     price: 22,
-    image: '/images/carne.jfif',
+    image: '/images/carne 2.jfif',
   },
   {
     id: 'agnello-al-forno',
@@ -54,7 +54,7 @@ export const menuItems: MenuItem[] = [
     name: 'Agnello al forno',
     description: 'Agnello arrosto con patate e rosmarino.',
     price: 20,
-    image: '/images/carne 2.jfif',
+    image: '/images/carne.jfif',
   },
   {
     id: 'margherita',
