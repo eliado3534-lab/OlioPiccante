@@ -2,7 +2,7 @@ import { ArrowLeft } from 'lucide-react';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
 import MenuBrowser from '@/components/menu/MenuBrowser';
-import Reveal from '@/components/common/Reveal';
+import ActionLink from '@/components/common/ActionLink';
 import { restaurant } from '@/data/restaurant';
 
 const { menuPage } = restaurant.content;
@@ -11,28 +11,23 @@ export default function MenuPage() {
   return (
     <>
       <Navbar solid />
-      <main className="min-h-screen bg-cream-100 pb-24 pt-32 sm:pt-40">
-        <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <Reveal className="mx-auto max-w-2xl text-center">
-            <p className="text-xs font-bold uppercase tracking-[0.3em] text-olive-600">{menuPage.eyebrow}</p>
-            <h1 className="mt-5 font-display text-5xl font-medium leading-[1.1] text-burgundy-950 sm:text-6xl">
-              {menuPage.title}
-            </h1>
-            <p className="mt-6 text-base leading-relaxed text-stone-600 sm:text-lg">{menuPage.description}</p>
-          </Reveal>
+      <main className="min-h-screen bg-carta-100 pb-24 pt-28 text-ink-900 sm:pt-36">
+        <div className="mx-auto max-w-[110rem] px-5 sm:px-8">
+          <div className="press-in grid items-end gap-6 border-b-[3px] border-ink-900 pb-10 lg:grid-cols-12">
+            <div className="lg:col-span-7">
+              <h1 className="display text-[clamp(3rem,8vw,6rem)] text-ink-900">{menuPage.title}</h1>
+            </div>
+            <div className="lg:col-span-5">
+              <p className="max-w-[60ch] text-base leading-relaxed text-ink-700 sm:text-lg">{menuPage.description}</p>
+            </div>
+          </div>
 
-          <Reveal delay={150} className="mt-14">
+          <div className="mt-12">
             <MenuBrowser />
-          </Reveal>
+          </div>
 
-          <div className="mt-16 text-center">
-            <a
-              href="/"
-              className="group inline-flex items-center gap-2 text-sm font-bold uppercase tracking-[0.15em] text-burgundy-700 transition hover:text-burgundy-900"
-            >
-              <ArrowLeft className="h-4 w-4 transition duration-300 group-hover:-translate-x-1" aria-hidden="true" />
-              {menuPage.backLabel}
-            </a>
+          <div className="mt-16">
+            <ActionLink href="/" label={menuPage.backLabel} icon={ArrowLeft} variant="outline" />
           </div>
         </div>
       </main>

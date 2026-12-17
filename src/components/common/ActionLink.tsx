@@ -1,6 +1,6 @@
 import type { LucideIcon } from 'lucide-react';
 
-type ActionVariant = 'primary' | 'outline' | 'light';
+type ActionVariant = 'accent' | 'solid' | 'light' | 'outline' | 'outline-light' | 'ghost';
 
 interface ActionLinkProps {
   href: string | null;
@@ -12,30 +12,31 @@ interface ActionLinkProps {
 }
 
 const variantClasses: Record<ActionVariant, string> = {
-  primary:
-    'bg-burgundy-700 text-cream-100 shadow-lg shadow-burgundy-900/20 hover:bg-burgundy-800 focus-visible:ring-burgundy-700',
-  outline:
-    'border border-burgundy-700 text-burgundy-700 hover:bg-burgundy-700 hover:text-cream-100 focus-visible:ring-burgundy-700',
-  light:
-    'bg-cream-100 text-burgundy-900 shadow-lg shadow-black/20 hover:bg-white focus-visible:ring-cream-100',
+  accent: 'bg-vermiglio-500 text-carta-50 hover:bg-ink-900',
+  solid: 'bg-ink-900 text-carta-50 hover:bg-vermiglio-500',
+  light: 'bg-carta-100 text-ink-900 hover:bg-vermiglio-500 hover:text-carta-50',
+  outline: 'border-[3px] border-ink-900 text-ink-900 hover:bg-ink-900 hover:text-carta-50',
+  'outline-light': 'border-[3px] border-carta-100/70 text-carta-50 hover:bg-carta-100 hover:text-ink-900',
+  ghost: 'px-0 py-1 text-ink-900 underline decoration-2 underline-offset-4 hover:text-vermiglio-600',
 };
 
 export default function ActionLink({
   href,
   label,
   icon: Icon,
-  variant = 'primary',
+  variant = 'accent',
   className = '',
   external = false,
 }: ActionLinkProps) {
-  const base = `inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-bold tracking-wide transition duration-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-offset-2 ${className}`;
+  const base =
+    'inline-flex items-center justify-center gap-2.5 px-7 py-3.5 text-center text-[0.8rem] font-extrabold uppercase tracking-[0.14em] transition-colors duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-vermiglio-500 focus-visible:ring-offset-2 focus-visible:ring-offset-carta-100';
 
   if (!href) {
     return (
       <span
         aria-disabled="true"
         title="Disponibile a breve"
-        className={`${base} cursor-not-allowed border border-stone-300 bg-stone-100 text-stone-500`}
+        className={`${base} cursor-not-allowed border-[3px] border-ink-900/15 text-ink-900/35 ${className}`}
       >
         {Icon && <Icon className="h-4 w-4" aria-hidden="true" />}
         {label}
@@ -48,7 +49,7 @@ export default function ActionLink({
       href={href}
       target={external ? '_blank' : undefined}
       rel={external ? 'noopener noreferrer' : undefined}
-      className={`${base} ${variantClasses[variant]} hover:-translate-y-0.5 active:translate-y-0`}
+      className={`${base} ${variantClasses[variant]} ${className}`}
     >
       {Icon && <Icon className="h-4 w-4" aria-hidden="true" />}
       {label}

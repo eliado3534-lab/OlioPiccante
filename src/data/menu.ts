@@ -33,10 +33,10 @@ export const menuItems: MenuItem[] = [
     image: '/images/carbonara.jfif',
   },
   {
-    id: 'pasta-al-pomodoro',
+    id: 'amatriciana',
     categoryId: 'primi',
-    name: 'Pasta al pomodoro',
-    description: 'Pasta con salsa di pomodoro e basilico fresco.',
+    name: 'Amatriciana',
+    description: 'Pasta con guanciale, pomodoro e pecorino romano.',
     price: 11,
     image: '/images/amatriciana.jfif',
   },
@@ -62,7 +62,7 @@ export const menuItems: MenuItem[] = [
     name: 'Margherita',
     description: 'Pomodoro, mozzarella e basilico.',
     price: 8,
-    image: '/images/Pizza margh.jfif',
+    image: '/images/Pizza margh.jfif.jpg',
   },
   {
     id: 'funghi',
@@ -78,6 +78,6 @@ export const menuItems: MenuItem[] = [
     name: 'Pomodorini e stracciatella',
     description: 'Mozzarella, pomodorini e stracciatella.',
     price: 12,
-    image: '/images/pizza pom e strac.jfif',
+    image: '/images/pizza pom e strac.jfif.jpg',
   },
 ];

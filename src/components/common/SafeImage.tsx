@@ -13,7 +13,7 @@ export default function SafeImage({
   src,
   alt,
   className = '',
-  fallbackClassName = 'bg-gradient-to-br from-cream-200 to-olive-100 text-olive-600',
+  fallbackClassName = 'bg-ink-800 text-carta-300/50',
   loading = 'lazy',
 }: SafeImageProps) {
   const [failedSrc, setFailedSrc] = useState<string | null>(null);

@@ -10,63 +10,92 @@ export default function Hero() {
   const phoneUrl = getPhoneUrl();
   const emailUrl = getEmailUrl();
 
+  const marqueeText = `${restaurant.shortName.toUpperCase()} · DAL ${restaurant.foundedYear} · ${restaurant.city.toUpperCase()} · CUCINA TRADIZIONALE · PRIMI · SECONDI · PIZZE · `;
+
   return (
-    <section className="relative isolate flex min-h-[100svh] items-center overflow-hidden bg-burgundy-950 text-cream-100">
+    <section className="relative isolate flex min-h-[100svh] flex-col justify-between overflow-hidden bg-ink-950 text-carta-100">
       <SafeImage
         src={restaurant.images.hero.src}
         alt={restaurant.images.hero.alt}
         loading="eager"
-        fallbackClassName="bg-gradient-to-br from-burgundy-900 via-burgundy-800 to-olive-900 text-cream-200/40"
-        className="absolute inset-0 -z-20 h-full w-full origin-center object-cover animate-slow-zoom motion-reduce:animate-none"
+        fallbackClassName="bg-ink-900 text-carta-300/30"
+        className="plate-img absolute inset-0 -z-30 h-full w-full object-cover opacity-55"
       />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-b from-burgundy-950/85 via-burgundy-950/65 to-burgundy-950/95" />
-      <div className="absolute inset-0 -z-10 bg-gradient-to-r from-burgundy-950/70 via-transparent to-transparent" />
+      <div
+        aria-hidden="true"
+        className="absolute inset-0 -z-20 bg-gradient-to-b from-ink-950/85 via-ink-950/55 to-ink-950"
+      />
 
-      <div className="mx-auto w-full max-w-7xl px-5 pb-16 pt-32 sm:px-8 lg:pt-40">
-        <div className="max-w-3xl">
-          <p className="animate-fade-up text-xs font-bold uppercase tracking-[0.3em] text-ochre-200 motion-reduce:animate-none">
-            {hero.eyebrow}
-          </p>
-          <h1 className="animate-fade-up mt-6 font-display text-5xl font-medium leading-[1.1] sm:text-6xl lg:text-7xl [animation-delay:150ms] motion-reduce:animate-none">
-            {hero.title}
-          </h1>
-          <p className="animate-fade-up mt-6 max-w-2xl text-base leading-relaxed text-cream-200/90 sm:text-lg [animation-delay:300ms] motion-reduce:animate-none">
-            {hero.subtitle}
-          </p>
+      {/* Diagonal crimson manifesto band (scroll-driven) */}
+      <div
+        aria-hidden="true"
+        className="hero-band pointer-events-none absolute -left-[15vw] top-[18vh] -z-10 h-32 w-[130vw] -rotate-[7deg] bg-vermiglio-500/85 mix-blend-multiply sm:h-44"
+      />
 
-          <div className="animate-fade-up mt-10 flex flex-col gap-4 sm:flex-row [animation-delay:450ms] motion-reduce:animate-none">
-            <ActionLink href={hero.primaryCta.href} label={hero.primaryCta.label} variant="light" />
-            <ActionLink
-              href={hero.mobileCta.href}
-              label={hero.mobileCta.label}
-              variant="outline"
-              className="border-cream-100/60 text-cream-100 hover:bg-cream-100 hover:text-burgundy-950 md:hidden"
-            />
+      <div className="mx-auto flex w-full max-w-[110rem] flex-1 flex-col justify-end px-5 pb-10 pt-28 sm:px-8 sm:pb-14 lg:pt-36">
+        <div className="grid items-end gap-10 lg:grid-cols-12 lg:gap-12">
+          <div className="press-in lg:col-span-8">
+            <div className="mb-5 flex flex-wrap items-center gap-3 text-[0.7rem] font-extrabold uppercase tracking-[0.26em] text-vermiglio-300">
+              <span>{restaurant.city}</span>
+              <span aria-hidden="true">·</span>
+              <span>Dal {restaurant.foundedYear}</span>
+              <span aria-hidden="true">·</span>
+              <span className="border border-carta-100/30 px-2 py-0.5 text-carta-200">{restaurant.demoBadge}</span>
+            </div>
+
+            <h1 className="hero-mast display text-[clamp(3.25rem,9vw,7.5rem)] tracking-[-0.02em] text-carta-50">
+              {hero.title}
+            </h1>
+            <p className="mt-5 max-w-2xl border-l-[3px] border-vermiglio-500 pl-4 text-lg font-bold leading-snug tracking-tight text-carta-100 sm:text-2xl">
+              {hero.tagline}
+            </p>
+          </div>
+
+          <div className="press-in lg:col-span-4 lg:border-l-[3px] lg:border-vermiglio-500 lg:pl-8 [animation-delay:120ms]">
+            <p className="text-base leading-relaxed text-carta-200 sm:text-lg">{hero.subtitle}</p>
+
+            <div className="mt-8 flex flex-col gap-3 sm:flex-row lg:flex-col">
+              <ActionLink href={hero.primaryCta.href} label={hero.primaryCta.label} variant="accent" />
+              <ActionLink href={hero.secondaryCta.href} label={hero.secondaryCta.label} variant="outline-light" />
+            </div>
           </div>
         </div>
 
-        <ul className="animate-fade-up mt-16 flex flex-wrap gap-x-8 gap-y-4 border-t border-cream-100/20 pt-8 text-sm text-cream-200/90 [animation-delay:600ms] motion-reduce:animate-none">
+        <ul className="mt-12 flex flex-wrap gap-x-8 gap-y-3 border-t-[3px] border-carta-100/20 pt-6 text-xs font-bold uppercase tracking-[0.14em] text-carta-200/90 sm:text-sm">
           <li className="flex items-center gap-2">
-            <MapPin className="h-4 w-4 text-ochre-200" aria-hidden="true" />
-            {restaurant.address.street}, {restaurant.address.city}
+            <MapPin className="h-4 w-4 shrink-0 text-vermiglio-400" aria-hidden="true" />
+            <span>
+              {restaurant.address.street}, {restaurant.address.city}
+            </span>
           </li>
           {phoneUrl && (
             <li>
-              <a href={phoneUrl} className="flex items-center gap-2 transition hover:text-cream-100">
-                <Phone className="h-4 w-4 text-ochre-200" aria-hidden="true" />
-                {restaurant.contact.phone}
+              <a href={phoneUrl} className="flex items-center gap-2 transition-colors hover:text-vermiglio-300">
+                <Phone className="h-4 w-4 shrink-0 text-vermiglio-400" aria-hidden="true" />
+                <span>{restaurant.contact.phone}</span>
               </a>
             </li>
           )}
           {emailUrl && (
             <li>
-              <a href={emailUrl} className="flex items-center gap-2 transition hover:text-cream-100">
-                <Mail className="h-4 w-4 text-ochre-200" aria-hidden="true" />
-                {restaurant.contact.email}
+              <a href={emailUrl} className="flex items-center gap-2 transition-colors hover:text-vermiglio-300">
+                <Mail className="h-4 w-4 shrink-0 text-vermiglio-400" aria-hidden="true" />
+                <span>{restaurant.contact.email}</span>
               </a>
             </li>
           )}
         </ul>
+      </div>
+
+      {/* Manifesto ticker strip */}
+      <div
+        aria-hidden="true"
+        className="w-full overflow-hidden border-y-[3px] border-ink-950 bg-vermiglio-500 py-2.5 text-carta-50"
+      >
+        <div className="animate-marquee flex w-max whitespace-nowrap font-display text-lg tracking-[0.06em] sm:text-xl">
+          <span>{marqueeText}</span>
+          <span>{marqueeText}</span>
+        </div>
       </div>
     </section>
   );

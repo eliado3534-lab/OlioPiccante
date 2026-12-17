@@ -45,18 +45,18 @@ export const restaurant = {
       { src: '/images/cliente che mangia.jfif', alt: 'Cliente che gusta un piatto' },
       { src: '/images/pizze.jfif', alt: 'Pizze appena sfornate' },
       { src: '/images/carne.jfif', alt: 'Piatto di carne' },
-      { src: '/images/amatriciana.jfif', alt: 'Piatto di amatriciana' },
     ],
   },
 
   content: {
     hero: {
       eyebrow: 'Dal 1956, specialisti del gusto',
-      title: 'Ristorante Olio Piccante: la tradizione ha un sapore. Noi lo rendiamo indimenticabile.',
+      title: 'Ristorante Olio Piccante',
+      tagline: 'La tradizione ha un sapore. Noi lo rendiamo indimenticabile.',
       subtitle:
         'Dal 1956 portiamo in tavola il cuore della cucina italiana. Sapori autentici, ingredienti selezionati e una passione che si tramanda nel tempo. A Roma, ogni piatto racconta una storia.',
-      primaryCta: { label: 'Scopri il nostro menu', href: '#menu' },
-      mobileCta: { label: 'Prenota un tavolo', href: '#prenota' },
+      primaryCta: { label: 'Prenota un tavolo', href: '#prenota' },
+      secondaryCta: { label: 'Scopri il nostro menu', href: '#menu' },
     },
     story: {
       eyebrow: 'Il gusto che attraversa le generazioni',
@@ -91,6 +91,8 @@ export const restaurant = {
       whatsappLabel: 'Prenota su WhatsApp',
       callLabel: 'Chiamaci',
       mapsLabel: 'Apri su Maps',
+      whatsappCompactLabel: 'WhatsApp',
+      callCompactLabel: 'Chiama',
     },
     menuPage: {
       eyebrow: 'Menu digitale',
