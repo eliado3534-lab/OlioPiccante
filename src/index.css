@@ -15,11 +15,13 @@
   html {
     scroll-behavior: smooth;
     -webkit-text-size-adjust: 100%;
+    overflow-x: clip;
   }
 
   body {
     @apply bg-carta-100 font-sans text-ink-900 antialiased;
     line-height: 1.5;
+    overflow-x: clip;
   }
 
   h1,

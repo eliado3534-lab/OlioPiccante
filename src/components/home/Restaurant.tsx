@@ -18,14 +18,17 @@ export default function Restaurant() {
             {restaurant.images.gallery.map((image, index) => (
               <div
                 key={image.src}
-                className={`group overflow-hidden border-[3px] border-carta-100/20 bg-ink-900 ${index === 0 ? 'col-span-2 aspect-[16/9]' : 'aspect-[4/3]'
-                  }`}
+                className={`group overflow-hidden border-[3px] border-carta-100/20 bg-ink-900 ${
+                  index === 0 ? 'col-span-2 aspect-[16/9]' : 'aspect-[4/3]'
+                }`}
               >
                 <SafeImage
                   src={image.src}
                   alt={image.alt}
                   fallbackClassName="bg-ink-900 text-carta-300/40"
-                  className="plate-img h-full w-full object-cover transition-transform duration-700 group-hover:scale-105"
+                  className={`plate-img h-full w-full object-cover transition-transform duration-700 group-hover:scale-105 ${
+                    index === 1 || index === 2 ? 'object-[center_80%]' : ''
+                  }`}
                 />
               </div>
             ))}

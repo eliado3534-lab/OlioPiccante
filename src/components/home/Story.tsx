@@ -9,7 +9,7 @@ export default function Story() {
   return (
     <section id="storia" className="scroll-mt-20 border-b-[3px] border-ink-900 bg-carta-100 py-20 text-ink-900 sm:py-28">
       <div className="mx-auto grid max-w-[110rem] items-start gap-12 px-5 sm:px-8 lg:grid-cols-12 lg:gap-16">
-        <div className="press relative lg:col-span-5">
+        <div className="press relative min-w-0 lg:col-span-5">
           <div className="aspect-[4/5] overflow-hidden border-[3px] border-ink-900 bg-ink-900">
             <SafeImage
               src={restaurant.images.story.src}

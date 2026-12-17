@@ -23,14 +23,14 @@ export default function MobileBookingBar() {
           icon={MessageCircle}
           variant="accent"
           external
-          className="flex-1 !px-4"
+          className="min-w-0 flex-1 !px-3"
         />
         <ActionLink
           href={phoneUrl}
           label={booking.callCompactLabel}
           icon={Phone}
           variant="outline"
-          className="flex-1 !px-4"
+          className="min-w-0 flex-1 !px-3"
         />
       </div>
     </nav>

@@ -15,7 +15,7 @@ export default function Booking() {
     <section id="prenota" className="scroll-mt-20 border-t-[3px] border-ink-900 bg-carta-100 py-20 text-ink-900 sm:py-28">
       <div className="mx-auto max-w-[110rem] px-5 sm:px-8">
         <div className="press grid items-end gap-10 lg:grid-cols-12">
-          <div className="lg:col-span-7">
+          <div className="min-w-0 lg:col-span-7">
             <h2 className="display text-[clamp(2.6rem,6vw,5.5rem)] text-ink-900">{booking.title}</h2>
             <p className="mt-6 max-w-[62ch] text-base leading-[1.75] text-ink-700 sm:text-lg">{booking.body}</p>
           </div>

@@ -37,11 +37,11 @@ export const restaurant = {
   ],
 
   images: {
-    hero: { src: '/images/Tavoli fuori.jfif', alt: 'Tavoli all\'aperto di Ristorante Olio Piccante' },
-    story: { src: '/images/Tavoli.jfif', alt: 'Sala del ristorante con tavoli apparecchiati' },
+    hero: { src: '/images/05-_DSC4508-1.jpg', alt: 'Tavoli all\'aperto di Ristorante Olio Piccante' },
+    story: { src: '/images/14-_DSC4526.jpg', alt: 'Sala del ristorante con tavoli apparecchiati' },
     gallery: [
-      { src: '/images/Tavoli.jfif', alt: 'Tavoli apparecchiati nella sala' },
-      { src: '/images/Tavoli fuori.jfif', alt: 'Tavoli all\'aperto' },
+      { src: '/images/01-_DSC4502.jpg', alt: 'Sala del ristorante Olio Piccante' },
+      { src: '/images/07-_DSC4512.jpg', alt: 'Atmosfera e tavoli di Olio Piccante' },
       { src: '/images/cliente che mangia.jfif', alt: 'Cliente che gusta un piatto' },
       { src: '/images/pizze.jfif', alt: 'Pizze appena sfornate' },
       { src: '/images/carne.jfif', alt: 'Piatto di carne' },
